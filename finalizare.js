@@ -108,8 +108,7 @@
         facturare: { tip: tip(), cif: v('cif'), denumire: v('denumire'), strada: v('strada'), strada2: v('strada2'),
                      judet: v('judet'), localitate: v('localitate'), cod_postal: v('cod_postal') },
         acord_termeni: $('acord_termeni').checked,
-        acord_digital: $('acord_digital').checked,
-        acord_marketing: $('acord_marketing').checked
+        acord_digital: $('acord_digital').checked
       };
       payload.cheie_unica = cheieSesiune + '-' + hash(JSON.stringify(payload));
 
