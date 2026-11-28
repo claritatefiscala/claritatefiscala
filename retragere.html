@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Retragere din contract · Claritate Fiscală</title>
+  <link rel="stylesheet" href="fonts/fonts.css" />
+  <link rel="stylesheet" href="cos.css" />
+  <script src="cookie-consent.js"></script>
+</head>
+<body>
+
+<nav>
+  <a href="/" class="nav-logo">Claritate <span>Fiscală</span></a>
+  <div class="nav-links">
+    <a href="ghiduri.html" class="nav-extra">Ghiduri</a>
+    <a href="cos.html" class="nav-cos" aria-label="Coșul tău">Coș <span class="badge" data-cos-count style="display:none">0</span></a>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="hero-inner">
+    <h1>Retrageți-vă din contract aici</h1>
+    <p>Pentru comenzile plasate pe claritatefiscala.ro.</p>
+  </div>
+</header>
+
+<main>
+  <div class="wrap" style="display:block;max-width:680px;margin-left:auto;margin-right:auto">
+    <section class="card">
+      <p>Consumatorii au, în general, 14 zile pentru a se retrage dintr-un contract la distanță. Pentru produsele noastre digitale, dreptul de retragere încetează când începem să îți trimitem fișierele, dacă ți-ai dat acordul și ai confirmat că știi acest lucru. Detalii în <a href="termeni-si-conditii.html">Termeni și Condiții</a>, secțiunea 6.</p>
+      <p class="nota">Nu trebuie să motivezi decizia. Poți trimite și o declarație neechivocă la <a href="mailto:claritate.fiscala@gmail.com">claritate.fiscala@gmail.com</a>. Datele de mai jos sunt folosite doar pentru a procesa retragerea (<a href="politica-de-confidentialitate.html">Politica de confidențialitate</a>).</p>
+
+      <form id="retragere-form" novalidate>
+        <div class="camp"><label for="r-nume">Numele tău *</label><input type="text" id="r-nume" autocomplete="name" maxlength="100" required /></div>
+        <div class="camp"><label for="r-contract">Contractul din care te retragi: numărul comenzii (ex. CF-XXXXXXX) sau produsul și data comenzii *</label><input type="text" id="r-contract" maxlength="200" required /></div>
+        <div class="camp"><label for="r-email">Emailul la care primești confirmarea *</label><input type="email" id="r-email" autocomplete="email" maxlength="254" required /></div>
+        <input type="text" id="r-site" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px" />
+        <p>Prin apăsarea butonului de mai jos declar că mă retrag din contractul indicat.</p>
+        <div id="r-mesaj" class="mesaj eroare ascuns" role="alert"></div>
+        <button type="submit" id="r-buton" class="btn btn-aur">Confirmați retragerea</button>
+      </form>
+      <div id="r-succes" class="ascuns" role="status" tabindex="-1">
+        <h2>Declarația de retragere a fost transmisă</h2>
+        <p id="r-confirmare"></p>
+        <pre id="r-copie" style="white-space:pre-wrap;font-family:inherit"></pre>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer>
+  <span>© 2026 Alina Savu · Claritate Fiscală</span> ·
+  <a href="politica-de-confidentialitate.html">Politică de confidențialitate</a> ·
+  <a href="termeni-si-conditii.html">Termeni și Condiții</a> ·
+  <a href="faq.html">Întrebări frecvente</a>
+  <div style="flex-basis:100%;width:100%;margin-top:.6rem;"><a href="retragere.html" style="color:inherit;font-weight:700;text-decoration:underline;">Retrageți-vă din contract aici</a></div>
+</footer>
+
+<script src="cos-config.js"></script>
+<script src="cos.js"></script>
+<script src="retragere.js"></script>
+</body>
+</html>
