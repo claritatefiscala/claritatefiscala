@@ -143,6 +143,11 @@
       .step-grid { grid-template-columns: 1fr; }
     }
   </style>
+<style>
+    /* accesibilitate: contrast, linkuri, ecran ingust */
+    footer a { color: #7a621d; }
+    footer a { text-decoration: underline; }
+  </style>
 </head>
 
 <body>
@@ -201,7 +206,7 @@
 
   <h2>Pragurile în lei, pentru 2026</h2>
 
-  <div class="tbl-wrap">
+  <div class="tbl-wrap" tabindex="0" role="region" aria-label="Tabel (se poate derula pe orizontală)">
     <table>
       <thead>
         <tr><th scope="col">Prag</th><th scope="col">Bază de calcul</th><th scope="col">CASS corespunzătoare (10%)</th></tr>

@@ -143,6 +143,11 @@
       .step-grid { grid-template-columns: 1fr; }
     }
   </style>
+<style>
+    /* accesibilitate: contrast, linkuri, ecran ingust */
+    footer a { color: #7a621d; }
+    footer a { text-decoration: underline; }
+  </style>
 </head>
 
 <body>
@@ -214,7 +219,7 @@
 
   <p>Procedura se bazează pe Ordinul ministrului justiției nr. 2938/C/2024. Potrivit art. 1, actualizarea se realizează <strong>la cerere</strong>, deci cererea trebuie depusă de tine; certificatele emise anterior rămân valabile până la data actualizării (art. 4). Registrul Comerțului pune la dispoziție online un instrument de previzualizare a conversiei codurilor din Rev.2 în Rev.3 — folosește-l înainte să depui orice. Documentele depind de situația ta și de forma juridică:</p>
 
-  <div class="tbl-wrap">
+  <div class="tbl-wrap" tabindex="0" role="region" aria-label="Tabel (se poate derula pe orizontală)">
     <table>
       <thead>
         <tr><th>Situația ta</th><th>Societăți (persoane juridice)</th><th>PFA, II, IF</th></tr>

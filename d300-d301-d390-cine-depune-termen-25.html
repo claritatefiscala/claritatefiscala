@@ -136,6 +136,11 @@
       .article-body { padding: 2rem 5% 4rem; }
     }
   </style>
+<style>
+    /* accesibilitate: contrast, linkuri, ecran ingust */
+    footer a { color: #7a621d; }
+    footer a { text-decoration: underline; }
+  </style>
 </head>
 
 <body>
@@ -166,7 +171,7 @@
 
   <p>Cea mai simplă distincție, înainte de detalii: <strong>D300 e pentru plătitorii obișnuiți de TVA, D301 e pentru persoanele neînregistrate conform art. 316 (art. 324 alin. (1)) — un plătitor înregistrat normal raportează aceleași operațiuni în D300 — iar D390 e strict despre operațiuni intracomunitare</strong> — indiferent dacă ești plătitor sau ai doar cod special.</p>
 
-  <div class="tbl-wrap">
+  <div class="tbl-wrap" tabindex="0" role="region" aria-label="Tabel (se poate derula pe orizontală)">
     <table>
       <thead>
         <tr><th scope="col">Declarație</th><th scope="col">Cine depune</th><th scope="col">Ce declară</th><th scope="col">Se depune „pe zero”?</th></tr>

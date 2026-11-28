@@ -143,6 +143,11 @@
       .step-grid { grid-template-columns: 1fr; }
     }
   </style>
+<style>
+    /* accesibilitate: contrast, linkuri, ecran ingust */
+    footer a { color: #7a621d; }
+    footer a { text-decoration: underline; }
+  </style>
 </head>
 
 <body>
@@ -193,7 +198,7 @@
 
   <p>Lista excepțiilor este mai lungă decât se crede în general, și merită verificată atent dacă activezi într-o formă mai puțin obișnuită:</p>
 
-  <div class="tbl-wrap">
+  <div class="tbl-wrap" tabindex="0" role="region" aria-label="Tabel (se poate derula pe orizontală)">
     <table>
       <thead>
         <tr><th scope="col">Categorie exceptată</th><th scope="col">Observație</th></tr>
@@ -280,7 +285,7 @@
 
   <p>Codul de procedură fiscală (Legea nr. 207/2015, art. 337¹ — potrivit surselor profesionale; nu am putut verifica aici articolul exact) sancționează distinct două situații:</p>
 
-  <div class="tbl-wrap">
+  <div class="tbl-wrap" tabindex="0" role="region" aria-label="Tabel (se poate derula pe orizontală)">
     <table>
       <thead>
         <tr><th scope="col">Abatere</th><th scope="col">Amendă</th></tr>

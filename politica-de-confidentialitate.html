@@ -108,6 +108,12 @@
       .data-table th, .data-table td { padding: 0.5rem 0.7rem; }
     }
   </style>
+<style>
+    /* accesibilitate: contrast, linkuri, ecran ingust */
+    .page-body a { color: #7a621d; }
+    footer a { color: #7a621d; }
+    .page-body a:not([class]) { text-decoration: underline; }
+  </style>
 </head>
 <body>
 
@@ -135,7 +141,7 @@
 
   <h2>2. Ce date colectăm și de ce</h2>
 
-  <table class="data-table">
+  <div style="overflow-x:auto" tabindex="0" role="region" aria-label="Tabel (se poate derula pe orizontală)"><table class="data-table">
     <thead>
       <tr>
         <th>Date colectate</th>
@@ -180,7 +186,7 @@
         <td>Interesul nostru legitim de a securiza formularul (art. 6.1.f GDPR)</td>
       </tr>
     </tbody>
-  </table>
+  </table></div>
 
   <p><strong>Date obligatorii și opționale.</strong> Pentru a plasa o comandă sunt obligatorii: prenumele și numele, adresa de email, telefonul, adresa completă de facturare (iar pentru persoane juridice, denumirea și CIF) și cele două bife necesare comenzii (termeni și furnizarea conținutului digital). Fără ele nu putem procesa comanda, livra produsele și emite factura. Sunt opționale: bifa pentru materiale informative și oferte, înscrierea la newsletter și acceptul pentru cookie-urile de analiză; refuzul lor nu afectează comanda.</p>
 

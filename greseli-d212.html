@@ -146,6 +146,10 @@
       .d212-structure { grid-template-columns: 1fr; }
     }
   </style>
+<style>
+    /* accesibilitate: contrast, linkuri, ecran ingust */
+    footer a { color: #7a621d; }
+  </style>
 </head>
 <body>
 
@@ -293,7 +297,7 @@
 
   <h2>Calendarul obligațiilor D212 pentru un PFA activ în 2026</h2>
 
-  <div class="tbl-wrap">
+  <div class="tbl-wrap" tabindex="0" role="region" aria-label="Tabel (se poate derula pe orizontală)">
     <table>
       <thead>
         <tr><th>Moment</th><th>Obligație</th></tr>

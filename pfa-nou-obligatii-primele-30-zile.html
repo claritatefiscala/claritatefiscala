@@ -137,6 +137,11 @@
       .step-grid { grid-template-columns: 1fr; }
     }
   </style>
+<style>
+    /* accesibilitate: contrast, linkuri, ecran ingust */
+    footer a { color: #7a621d; }
+    footer a { text-decoration: underline; }
+  </style>
 </head>
 
 <body>
@@ -235,7 +240,7 @@
 
   <h2>Rezumat</h2>
 
-  <div class="tbl-wrap">
+  <div class="tbl-wrap" tabindex="0" role="region" aria-label="Tabel (se poate derula pe orizontală)">
     <table>
       <thead>
         <tr><th scope="col">Când</th><th scope="col">Ce faci</th></tr>

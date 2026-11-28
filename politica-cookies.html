@@ -107,6 +107,13 @@
       .page-body { padding: 2rem 5% 4rem; }
     }
   </style>
+<style>
+    /* accesibilitate: contrast, linkuri, ecran ingust */
+    .page-body a { color: #7a621d; }
+    footer a { color: #7a621d; }
+    .page-body a:not([class]) { text-decoration: underline; }
+    .page-body a { overflow-wrap: anywhere; }
+  </style>
 </head>
 <body>
 
@@ -145,7 +152,7 @@
 
   <p>Pentru a funcționa, site-ul folosește câțiva furnizori externi, ale căror servicii pot folosi cookie-uri sau identificatori proprii. Rolul fiecărui furnizor (operator independent sau persoană împuternicită) și necesitatea identificatorilor depind de serviciul prestat și sunt stabilite în documentele acestora:</p>
 
-  <div class="tbl-wrap">
+  <div class="tbl-wrap" tabindex="0" role="region" aria-label="Tabel (se poate derula pe orizontală)">
     <table>
       <thead>
         <tr><th>Furnizor</th><th>Scop</th><th>Unde apare</th></tr>

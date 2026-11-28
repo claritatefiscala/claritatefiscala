@@ -136,6 +136,11 @@
       .article-body { padding: 2rem 5% 4rem; }
     }
   </style>
+<style>
+    /* accesibilitate: contrast, linkuri, ecran ingust */
+    footer a { color: #7a621d; }
+    footer a { text-decoration: underline; }
+  </style>
 </head>
 
 <body>
@@ -188,7 +193,7 @@
 
   <h2>Comparativ: delegare vs. clauză de mobilitate</h2>
 
-  <div class="tbl-wrap">
+  <div class="tbl-wrap" tabindex="0" role="region" aria-label="Tabel (se poate derula pe orizontală)">
     <table>
       <thead>
         <tr><th scope="col"></th><th scope="col">Delegare (art. 43-44)</th><th scope="col">Clauză de mobilitate (art. 25)</th></tr>

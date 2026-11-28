@@ -120,6 +120,11 @@
       .page-body { padding: 2rem 5% 4rem; }
     }
   </style>
+<style>
+    /* accesibilitate: contrast, linkuri, ecran ingust */
+    .unsub-note a { color: #7a621d; }
+    footer a { color: #7a621d; }
+  </style>
 </head>
 <body>
 
@@ -163,7 +168,7 @@
         Dezabonează-mă
       </button>
 
-      <input type="text" name="email_address_check" value="" class="input--hidden" />
+      <input type="text" name="email_address_check" value="" class="input--hidden" tabindex="-1" aria-hidden="true" autocomplete="off" />
       <input type="hidden" name="locale" value="ro" />
     </form>
     </div>
