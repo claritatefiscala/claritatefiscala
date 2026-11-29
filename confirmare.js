@@ -25,7 +25,7 @@
     }
     var email = info && info.email ? info.email : '';
     zona.appendChild(CF.el('div', { class: 'mesaj ok', role: 'status', text:
-      'Produsele ajung pe email' + (email ? ' la ' + email : '') + ', în maximum ' + (cfg.TERMEN_LIVRARE || '24 de ore lucrătoare') +
+      'Produsele ajung pe email' + (email ? ' la ' + email : '') + ', în maximum ' + (cfg.TERMEN_LIVRARE || '24 de ore') +
       ' de la confirmarea plății. Verifică și dosarul Spam/Promoții.' }));
     zona.appendChild(CF.el('p', { style: 'margin-top:1rem;font-size:.9rem', text:
       'Ai întrebări sau nu ai primit produsele în termen? Scrie-ne la ' + (cfg.EMAIL_CONTACT || '') + ' și menționează numărul comenzii.' }));
